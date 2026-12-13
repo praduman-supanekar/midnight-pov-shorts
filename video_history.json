@@ -129,7 +129,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-10T13:57:07.191103+00:00",
     "privacy_status": "public",
-    "views": 755
+    "views": 802
   },
   {
     "video_id": "KrYFU88HFGU",
@@ -141,7 +141,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-11T13:57:05.759259+00:00",
     "privacy_status": "public",
-    "views": 246
+    "views": 257
   },
   {
     "video_id": "CbVOru-vyM4",
@@ -152,6 +152,18 @@
     "visual_style": "cozy_amber_desk_lamp",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-12T13:57:12.207176+00:00",
+    "privacy_status": "public",
+    "views": 338
+  },
+  {
+    "video_id": "FL2riymsD4k",
+    "url": "https://www.youtube.com/shorts/FL2riymsD4k",
+    "topic": "sunset-ride-memories",
+    "title": "Sunset Ride & the Memory That Fades 🌇 #Shorts",
+    "pillar": "classic_deep_nostalgia",
+    "visual_style": "golden_sunset_shinkai",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-13T13:57:01.953532+00:00",
     "privacy_status": "public"
   }
 ]
