@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-12T11:00:52Z",
+  "updated_utc": "2026-12-13T11:00:56Z",
   "channel": "MidnightPOV",
   "confidence": 0.9,
-  "confidence_reason": "14 videos baseline",
+  "confidence_reason": "15 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "MEDIUM",
-  "latest_views": 246,
-  "avg_views": 300.6,
+  "latest_views": 338,
+  "avg_views": 314.9,
   "banned_topics": [
     "night"
   ],
@@ -15,24 +15,24 @@
   "avoid_lessons": [
     "CEO Watchdog: Stop repeating overused terms (night) seen in >=3 of last 10 uploads."
   ],
-  "radar_hint": "which planet did you land on? #asmr",
+  "radar_hint": "christmas lofi 🎄 8 hours of cozy holiday music",
   "radar_opportunity": {
     "niche_label": "Late Night Aesthetic & Relatable POV",
-    "recommended_angle": "which planet did you land on? #asmr",
+    "recommended_angle": "christmas lofi 🎄 8 hours of cozy holiday music",
     "top_outliers": [
       {
-        "title": "which planet did you land on? #asmr",
-        "views": 788668,
-        "views_per_hour": 3327.7,
-        "outlier_multiplier": 64.86,
-        "source_handle": "UCShuogYiHw43JQ6MGollVCA"
+        "title": "christmas lofi 🎄 8 hours of cozy holiday music",
+        "views": 805837,
+        "views_per_hour": 2857.6,
+        "outlier_multiplier": 75.15,
+        "source_handle": "@LofiGirl"
       },
       {
-        "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-        "views": 768963,
-        "views_per_hour": 2980.5,
-        "outlier_multiplier": 63.24,
-        "source_handle": "@LofiGirl"
+        "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
+        "views": 245750,
+        "views_per_hour": 312.3,
+        "outlier_multiplier": 22.92,
+        "source_handle": "@ChillhopMusic"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
