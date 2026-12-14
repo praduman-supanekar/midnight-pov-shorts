@@ -153,7 +153,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-12T13:57:12.207176+00:00",
     "privacy_status": "public",
-    "views": 338
+    "views": 340
   },
   {
     "video_id": "FL2riymsD4k",
@@ -164,6 +164,18 @@
     "visual_style": "golden_sunset_shinkai",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-13T13:57:01.953532+00:00",
+    "privacy_status": "public",
+    "views": 148
+  },
+  {
+    "video_id": "1c196mUhLf4",
+    "url": "https://www.youtube.com/shorts/1c196mUhLf4",
+    "topic": "empty-platform-twist",
+    "title": "Empty train platform secret 👀 #Shorts",
+    "pillar": "dark_side_chills",
+    "visual_style": "moonlit_train_indigo",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-14T13:56:51.933954+00:00",
     "privacy_status": "public"
   }
 ]
