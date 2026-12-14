@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-13T11:00:56Z",
+  "updated_utc": "2026-12-14T11:01:14Z",
   "channel": "MidnightPOV",
   "confidence": 0.9,
-  "confidence_reason": "15 videos baseline",
+  "confidence_reason": "16 videos baseline",
   "latest_verdict": "NORMAL",
-  "slop_risk": "MEDIUM",
-  "latest_views": 338,
-  "avg_views": 314.9,
+  "slop_risk": "LOW",
+  "latest_views": 148,
+  "avg_views": 305.9,
   "banned_topics": [
     "night"
   ],
@@ -22,16 +22,16 @@
     "top_outliers": [
       {
         "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-        "views": 805837,
-        "views_per_hour": 2857.6,
-        "outlier_multiplier": 75.15,
+        "views": 848099,
+        "views_per_hour": 2771.6,
+        "outlier_multiplier": 75.19,
         "source_handle": "@LofiGirl"
       },
       {
         "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-        "views": 245750,
-        "views_per_hour": 312.3,
-        "outlier_multiplier": 22.92,
+        "views": 248727,
+        "views_per_hour": 306.7,
+        "outlier_multiplier": 22.05,
         "source_handle": "@ChillhopMusic"
       }
     ],
