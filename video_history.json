@@ -129,7 +129,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-10T13:57:07.191103+00:00",
     "privacy_status": "public",
-    "views": 802
+    "views": 800
   },
   {
     "video_id": "KrYFU88HFGU",
@@ -165,7 +165,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-13T13:57:01.953532+00:00",
     "privacy_status": "public",
-    "views": 148
+    "views": 149
   },
   {
     "video_id": "1c196mUhLf4",
@@ -176,6 +176,18 @@
     "visual_style": "moonlit_train_indigo",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-14T13:56:51.933954+00:00",
+    "privacy_status": "public",
+    "views": 118
+  },
+  {
+    "video_id": "rg6X25z2XoU",
+    "url": "https://www.youtube.com/shorts/rg6X25z2XoU",
+    "topic": "sunset-ride-reverie",
+    "title": "Why that sunset ride feels like a goodbye 🚍 #Shorts",
+    "pillar": "classic_deep_nostalgia",
+    "visual_style": "cozy_amber_desk_lamp",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-15T13:56:50.517595+00:00",
     "privacy_status": "public"
   }
 ]
