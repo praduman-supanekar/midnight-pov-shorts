@@ -141,7 +141,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-11T13:57:05.759259+00:00",
     "privacy_status": "public",
-    "views": 257
+    "views": 256
   },
   {
     "video_id": "CbVOru-vyM4",
@@ -177,7 +177,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-14T13:56:51.933954+00:00",
     "privacy_status": "public",
-    "views": 118
+    "views": 114
   },
   {
     "video_id": "rg6X25z2XoU",
@@ -188,6 +188,18 @@
     "visual_style": "cozy_amber_desk_lamp",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-15T13:56:50.517595+00:00",
+    "privacy_status": "public",
+    "views": 157
+  },
+  {
+    "video_id": "wqHbzNZesjU",
+    "url": "https://www.youtube.com/shorts/wqHbzNZesjU",
+    "topic": "sleep-villain-2am-reveal",
+    "title": "Epic Sleep Battle Turns Meme Scroll 😴 #Shorts",
+    "pillar": "visual_reveal_comedy",
+    "visual_style": "golden_sunset_shinkai",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-16T13:57:20.653804+00:00",
     "privacy_status": "public"
   }
 ]
