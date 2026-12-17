@@ -117,7 +117,7 @@
     "pillar": "classic_deep_nostalgia",
     "uploaded_at": "2026-12-09T13:56:51.729242+00:00",
     "privacy_status": "public",
-    "views": 2
+    "views": 3
   },
   {
     "video_id": "DtLM9JBjFx8",
@@ -200,6 +200,18 @@
     "visual_style": "golden_sunset_shinkai",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-16T13:57:20.653804+00:00",
+    "privacy_status": "public",
+    "views": 528
+  },
+  {
+    "video_id": "RJV5xhx2f-I",
+    "url": "https://www.youtube.com/shorts/RJV5xhx2f-I",
+    "topic": "overthinking-2am-plot-twist",
+    "title": "Cancelled plans, overthinking, and the brain that never sleeps 🌙 #Shorts",
+    "pillar": "midnight_dark_comedy",
+    "visual_style": "rainy_neon_lofi",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-17T13:57:02.181424+00:00",
     "privacy_status": "public"
   }
 ]
