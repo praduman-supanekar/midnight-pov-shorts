@@ -67,7 +67,7 @@
     "pillar": "classic_deep_nostalgia",
     "uploaded_at": "2026-12-04T13:56:47.306482+00:00",
     "privacy_status": "public",
-    "views": 1109
+    "views": 1110
   },
   {
     "video_id": "QxseI0EnTdA",
@@ -201,7 +201,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-16T13:57:20.653804+00:00",
     "privacy_status": "public",
-    "views": 528
+    "views": 619
   },
   {
     "video_id": "RJV5xhx2f-I",
@@ -212,6 +212,18 @@
     "visual_style": "rainy_neon_lofi",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-17T13:57:02.181424+00:00",
+    "privacy_status": "public",
+    "views": 115
+  },
+  {
+    "video_id": "nUISV0mkdJs",
+    "url": "https://www.youtube.com/shorts/nUISV0mkdJs",
+    "topic": "midnight-hero-to-pajama-procrastinator",
+    "title": "When heroic vibes meet 3 AM pillow wars 🌙 #Shorts",
+    "pillar": "visual_reveal_comedy",
+    "visual_style": "cozy_amber_desk_lamp",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-18T13:57:15.364381+00:00",
     "privacy_status": "public"
   }
 ]
