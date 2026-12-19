@@ -189,7 +189,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-15T13:56:50.517595+00:00",
     "privacy_status": "public",
-    "views": 157
+    "views": 156
   },
   {
     "video_id": "wqHbzNZesjU",
@@ -201,7 +201,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-16T13:57:20.653804+00:00",
     "privacy_status": "public",
-    "views": 619
+    "views": 618
   },
   {
     "video_id": "RJV5xhx2f-I",
@@ -213,7 +213,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-17T13:57:02.181424+00:00",
     "privacy_status": "public",
-    "views": 115
+    "views": 112
   },
   {
     "video_id": "nUISV0mkdJs",
@@ -224,6 +224,18 @@
     "visual_style": "cozy_amber_desk_lamp",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-18T13:57:15.364381+00:00",
+    "privacy_status": "public",
+    "views": 21
+  },
+  {
+    "video_id": "WRqNgPEtQck",
+    "url": "https://www.youtube.com/shorts/WRqNgPEtQck",
+    "topic": "shadow-greets-me",
+    "title": "When Your Shadow Greets You… 🌙 #Shorts",
+    "pillar": "dark_side_chills",
+    "visual_style": "moonlit_train_indigo",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-19T13:57:24.944905+00:00",
     "privacy_status": "public"
   }
 ]
