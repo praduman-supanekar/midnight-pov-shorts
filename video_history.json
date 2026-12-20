@@ -87,7 +87,7 @@
     "pillar": "classic_deep_nostalgia",
     "uploaded_at": "2026-12-06T13:56:58.012850+00:00",
     "privacy_status": "public",
-    "views": 0
+    "views": 1
   },
   {
     "video_id": "1OMEpBNSZeo",
@@ -97,7 +97,7 @@
     "pillar": "classic_deep_nostalgia",
     "uploaded_at": "2026-12-07T14:14:06.904228+00:00",
     "privacy_status": "public",
-    "views": 0
+    "views": 1
   },
   {
     "video_id": "ViLfTROZ-IU",
@@ -107,7 +107,7 @@
     "pillar": "classic_deep_nostalgia",
     "uploaded_at": "2026-12-08T13:57:04.267679+00:00",
     "privacy_status": "public",
-    "views": 0
+    "views": 1
   },
   {
     "video_id": "lywQNhLYcqs",
@@ -117,7 +117,7 @@
     "pillar": "classic_deep_nostalgia",
     "uploaded_at": "2026-12-09T13:56:51.729242+00:00",
     "privacy_status": "public",
-    "views": 3
+    "views": 5
   },
   {
     "video_id": "DtLM9JBjFx8",
@@ -129,7 +129,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-10T13:57:07.191103+00:00",
     "privacy_status": "public",
-    "views": 800
+    "views": 803
   },
   {
     "video_id": "KrYFU88HFGU",
@@ -141,7 +141,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-11T13:57:05.759259+00:00",
     "privacy_status": "public",
-    "views": 256
+    "views": 257
   },
   {
     "video_id": "CbVOru-vyM4",
@@ -153,7 +153,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-12T13:57:12.207176+00:00",
     "privacy_status": "public",
-    "views": 340
+    "views": 341
   },
   {
     "video_id": "FL2riymsD4k",
@@ -165,7 +165,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-13T13:57:01.953532+00:00",
     "privacy_status": "public",
-    "views": 149
+    "views": 150
   },
   {
     "video_id": "1c196mUhLf4",
@@ -177,7 +177,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-14T13:56:51.933954+00:00",
     "privacy_status": "public",
-    "views": 114
+    "views": 118
   },
   {
     "video_id": "rg6X25z2XoU",
@@ -189,7 +189,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-15T13:56:50.517595+00:00",
     "privacy_status": "public",
-    "views": 156
+    "views": 157
   },
   {
     "video_id": "wqHbzNZesjU",
@@ -201,7 +201,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-16T13:57:20.653804+00:00",
     "privacy_status": "public",
-    "views": 618
+    "views": 620
   },
   {
     "video_id": "RJV5xhx2f-I",
@@ -213,7 +213,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-17T13:57:02.181424+00:00",
     "privacy_status": "public",
-    "views": 112
+    "views": 113
   },
   {
     "video_id": "nUISV0mkdJs",
@@ -225,7 +225,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-18T13:57:15.364381+00:00",
     "privacy_status": "public",
-    "views": 21
+    "views": 28
   },
   {
     "video_id": "WRqNgPEtQck",
@@ -236,6 +236,18 @@
     "visual_style": "moonlit_train_indigo",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-19T13:57:24.944905+00:00",
+    "privacy_status": "public",
+    "views": 846
+  },
+  {
+    "video_id": "au5e1cO6fV4",
+    "url": "https://www.youtube.com/shorts/au5e1cO6fV4",
+    "topic": "3am-epiphany-echo",
+    "title": "Who’s really watching you? 🌌 #Shorts",
+    "pillar": "visual_reveal_twist",
+    "visual_style": "rainy_neon_lofi",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-20T13:57:15.820831+00:00",
     "privacy_status": "public"
   }
 ]
