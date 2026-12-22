@@ -1,21 +1,23 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-21T11:01:13Z",
+  "updated_utc": "2026-12-22T11:01:12Z",
   "channel": "MidnightPOV",
   "confidence": 0.9,
-  "confidence_reason": "23 videos baseline",
+  "confidence_reason": "24 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "MEDIUM",
-  "latest_views": 163,
-  "avg_views": 301.6,
+  "latest_views": 91,
+  "avg_views": 298.6,
   "banned_topics": [
-    "night"
+    "night",
+    "plans"
   ],
   "winner_hooks": [
     "When Your Shadow Greets You… 🌙 #Shorts"
   ],
   "avoid_lessons": [
-    "CEO Watchdog: Stop repeating overused terms (night) seen in >=3 of last 10 uploads."
+    "CEO Watchdog: Stop repeating overused terms (night) seen in >=3 of last 10 uploads.",
+    "CEO Watchdog: Stop repeating overused terms (plans) seen in >=3 of last 10 uploads."
   ],
   "radar_hint": "cozy winter music ❄️ lofi beats to study / relax to",
   "radar_opportunity": {
@@ -24,16 +26,16 @@
     "top_outliers": [
       {
         "title": "cozy winter music ❄️ lofi beats to study / relax to",
-        "views": 524848,
-        "views_per_hour": 3229.8,
-        "outlier_multiplier": 23.11,
+        "views": 583279,
+        "views_per_hour": 3127.5,
+        "outlier_multiplier": 44.71,
         "source_handle": "@LofiGirl"
       },
       {
         "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-        "views": 268034,
-        "views_per_hour": 273.8,
-        "outlier_multiplier": 11.8,
+        "views": 270061,
+        "views_per_hour": 269.3,
+        "outlier_multiplier": 20.7,
         "source_handle": "@ChillhopMusic"
       }
     ],
