@@ -129,7 +129,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-10T13:57:07.191103+00:00",
     "privacy_status": "public",
-    "views": 803
+    "views": 804
   },
   {
     "video_id": "KrYFU88HFGU",
@@ -201,7 +201,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-16T13:57:20.653804+00:00",
     "privacy_status": "public",
-    "views": 620
+    "views": 621
   },
   {
     "video_id": "RJV5xhx2f-I",
@@ -272,6 +272,18 @@
     "visual_style": "moonlit_train_indigo",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-22T14:11:14.943290+00:00",
+    "privacy_status": "public",
+    "views": 907
+  },
+  {
+    "video_id": "sISp5DV-NMk",
+    "url": "https://www.youtube.com/shorts/sISp5DV-NMk",
+    "topic": "pillow-vs-villain-2am",
+    "title": "Epic Battle vs. Pillow 😂 #Shorts",
+    "pillar": "visual_reveal_comedy",
+    "visual_style": "cozy_amber_desk_lamp",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-23T13:57:25.113891+00:00",
     "privacy_status": "public"
   }
 ]
