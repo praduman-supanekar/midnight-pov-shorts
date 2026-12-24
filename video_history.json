@@ -273,7 +273,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-22T14:11:14.943290+00:00",
     "privacy_status": "public",
-    "views": 907
+    "views": 1012
   },
   {
     "video_id": "sISp5DV-NMk",
@@ -284,6 +284,18 @@
     "visual_style": "cozy_amber_desk_lamp",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-23T13:57:25.113891+00:00",
+    "privacy_status": "public",
+    "views": 35
+  },
+  {
+    "video_id": "OKG7lwqqxAI",
+    "url": "https://www.youtube.com/shorts/OKG7lwqqxAI",
+    "topic": "snowy-rooftop-shadow-twist",
+    "title": "Who’s really walking with me? 🌨️ #Shorts",
+    "pillar": "visual_reveal_twist",
+    "visual_style": "rainy_neon_lofi",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-24T13:57:02.923890+00:00",
     "privacy_status": "public"
   }
 ]
