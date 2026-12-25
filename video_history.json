@@ -273,7 +273,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-22T14:11:14.943290+00:00",
     "privacy_status": "public",
-    "views": 1012
+    "views": 1011
   },
   {
     "video_id": "sISp5DV-NMk",
@@ -285,7 +285,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-23T13:57:25.113891+00:00",
     "privacy_status": "public",
-    "views": 35
+    "views": 42
   },
   {
     "video_id": "OKG7lwqqxAI",
@@ -296,6 +296,18 @@
     "visual_style": "rainy_neon_lofi",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-24T13:57:02.923890+00:00",
+    "privacy_status": "public",
+    "views": 409
+  },
+  {
+    "video_id": "hdOlAEKPL7c",
+    "url": "https://www.youtube.com/shorts/hdOlAEKPL7c",
+    "topic": "reflection-lag-twist",
+    "title": "When your reflection lags... 🌙 #Shorts",
+    "pillar": "dark_side_chills",
+    "visual_style": "golden_sunset_shinkai",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-25T13:57:14.426924+00:00",
     "privacy_status": "public"
   }
 ]
