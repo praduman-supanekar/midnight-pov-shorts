@@ -285,7 +285,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-23T13:57:25.113891+00:00",
     "privacy_status": "public",
-    "views": 42
+    "views": 44
   },
   {
     "video_id": "OKG7lwqqxAI",
@@ -297,7 +297,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-24T13:57:02.923890+00:00",
     "privacy_status": "public",
-    "views": 409
+    "views": 450
   },
   {
     "video_id": "hdOlAEKPL7c",
@@ -308,6 +308,18 @@
     "visual_style": "golden_sunset_shinkai",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-25T13:57:14.426924+00:00",
+    "privacy_status": "public",
+    "views": 102
+  },
+  {
+    "video_id": "yuLP9wvYTn4",
+    "url": "https://www.youtube.com/shorts/yuLP9wvYTn4",
+    "topic": "sunrise-alarm-twist",
+    "title": "☀️ Sunrise stole my alarm? #Shorts",
+    "pillar": "visual_reveal_twist",
+    "visual_style": "cozy_amber_desk_lamp",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-26T13:57:01.369841+00:00",
     "privacy_status": "public"
   }
 ]
