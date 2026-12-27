@@ -273,7 +273,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-22T14:11:14.943290+00:00",
     "privacy_status": "public",
-    "views": 1011
+    "views": 1012
   },
   {
     "video_id": "sISp5DV-NMk",
@@ -285,7 +285,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-23T13:57:25.113891+00:00",
     "privacy_status": "public",
-    "views": 44
+    "views": 43
   },
   {
     "video_id": "OKG7lwqqxAI",
@@ -297,7 +297,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-24T13:57:02.923890+00:00",
     "privacy_status": "public",
-    "views": 450
+    "views": 463
   },
   {
     "video_id": "hdOlAEKPL7c",
@@ -320,6 +320,18 @@
     "visual_style": "cozy_amber_desk_lamp",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-26T13:57:01.369841+00:00",
+    "privacy_status": "public",
+    "views": 81
+  },
+  {
+    "video_id": "T4YW1yjY8S0",
+    "url": "https://www.youtube.com/shorts/T4YW1yjY8S0",
+    "topic": "reflection-smile-twist",
+    "title": "When My Reflection Smiles Back… 😬 #Shorts",
+    "pillar": "dark_side_chills",
+    "visual_style": "moonlit_train_indigo",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-27T13:57:21.759906+00:00",
     "privacy_status": "public"
   }
 ]
