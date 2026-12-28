@@ -321,7 +321,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-26T13:57:01.369841+00:00",
     "privacy_status": "public",
-    "views": 81
+    "views": 79
   },
   {
     "video_id": "T4YW1yjY8S0",
@@ -332,6 +332,18 @@
     "visual_style": "moonlit_train_indigo",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-27T13:57:21.759906+00:00",
+    "privacy_status": "public",
+    "views": 169
+  },
+  {
+    "video_id": "fRByr6MygZc",
+    "url": "https://www.youtube.com/shorts/fRByr6MygZc",
+    "topic": "3am-brain-drama-twist",
+    "title": "3 AM Brain Drama Unleashed 🌙 #Shorts",
+    "pillar": "midnight_dark_comedy",
+    "visual_style": "golden_sunset_shinkai",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-28T13:57:18.697789+00:00",
     "privacy_status": "public"
   }
 ]
