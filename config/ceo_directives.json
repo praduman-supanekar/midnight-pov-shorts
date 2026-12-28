@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-27T11:01:08Z",
+  "updated_utc": "2026-12-28T11:01:33Z",
   "channel": "MidnightPOV",
   "confidence": 0.9,
-  "confidence_reason": "29 videos baseline",
+  "confidence_reason": "30 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "LOW",
-  "latest_views": 81,
-  "avg_views": 306.0,
+  "latest_views": 169,
+  "avg_views": 301.4,
   "banned_topics": [
     "night",
     "plans"
@@ -20,24 +20,24 @@
     "CEO Watchdog: Stop repeating overused terms (night) seen in >=3 of last 10 uploads.",
     "CEO Watchdog: Stop repeating overused terms (plans) seen in >=3 of last 10 uploads."
   ],
-  "radar_hint": "cozy winter music ❄️ lofi beats to study / relax to",
+  "radar_hint": "more 3AM thoughts that will keep you AWAKE #asmr",
   "radar_opportunity": {
     "niche_label": "Late Night Aesthetic & Relatable POV",
-    "recommended_angle": "cozy winter music ❄️ lofi beats to study / relax to",
+    "recommended_angle": "more 3AM thoughts that will keep you AWAKE #asmr",
     "top_outliers": [
       {
-        "title": "cozy winter music ❄️ lofi beats to study / relax to",
-        "views": 790695,
-        "views_per_hour": 2579.8,
-        "outlier_multiplier": 35.82,
-        "source_handle": "@LofiGirl"
+        "title": "more 3AM thoughts that will keep you AWAKE #asmr",
+        "views": 1858717,
+        "views_per_hour": 5581.7,
+        "outlier_multiplier": 94.47,
+        "source_handle": "UCShuogYiHw43JQ6MGollVCA"
       },
       {
-        "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-        "views": 277234,
-        "views_per_hour": 246.9,
-        "outlier_multiplier": 12.56,
-        "source_handle": "@ChillhopMusic"
+        "title": "turning you into handsome squidward #asmr",
+        "views": 1027906,
+        "views_per_hour": 5438.7,
+        "outlier_multiplier": 52.24,
+        "source_handle": "UCShuogYiHw43JQ6MGollVCA"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
