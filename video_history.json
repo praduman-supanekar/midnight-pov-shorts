@@ -333,7 +333,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-27T13:57:21.759906+00:00",
     "privacy_status": "public",
-    "views": 169
+    "views": 168
   },
   {
     "video_id": "fRByr6MygZc",
@@ -344,6 +344,18 @@
     "visual_style": "golden_sunset_shinkai",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-28T13:57:18.697789+00:00",
+    "privacy_status": "public",
+    "views": 78
+  },
+  {
+    "video_id": "wgHCws53vhs",
+    "url": "https://www.youtube.com/shorts/wgHCws53vhs",
+    "topic": "shadow-follow-twist",
+    "title": "When Your Shadow Becomes Your Best Friend 🌌 #Shorts",
+    "pillar": "visual_reveal_twist",
+    "visual_style": "rainy_neon_lofi",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-29T13:57:27.035987+00:00",
     "privacy_status": "public"
   }
 ]
