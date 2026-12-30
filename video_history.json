@@ -345,7 +345,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-28T13:57:18.697789+00:00",
     "privacy_status": "public",
-    "views": 78
+    "views": 81
   },
   {
     "video_id": "wgHCws53vhs",
@@ -356,6 +356,18 @@
     "visual_style": "rainy_neon_lofi",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-29T13:57:27.035987+00:00",
+    "privacy_status": "public",
+    "views": 39
+  },
+  {
+    "video_id": "CqywpNm3NC8",
+    "url": "https://www.youtube.com/shorts/CqywpNm3NC8",
+    "topic": "overthinking-rail-2am-twist",
+    "title": "That One Hello That Won’t Quit 🤯 #Shorts",
+    "pillar": "midnight_dark_comedy",
+    "visual_style": "cozy_amber_desk_lamp",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-30T13:57:12.568819+00:00",
     "privacy_status": "public"
   }
 ]
