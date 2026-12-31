@@ -333,7 +333,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-27T13:57:21.759906+00:00",
     "privacy_status": "public",
-    "views": 168
+    "views": 167
   },
   {
     "video_id": "fRByr6MygZc",
@@ -345,7 +345,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-28T13:57:18.697789+00:00",
     "privacy_status": "public",
-    "views": 81
+    "views": 82
   },
   {
     "video_id": "wgHCws53vhs",
@@ -368,6 +368,18 @@
     "visual_style": "cozy_amber_desk_lamp",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-30T13:57:12.568819+00:00",
+    "privacy_status": "public",
+    "views": 23
+  },
+  {
+    "video_id": "Blo1P0paZ30",
+    "url": "https://www.youtube.com/shorts/Blo1P0paZ30",
+    "topic": "empty-train-reflection-wave",
+    "title": "Empty Train, Unexpected Wave 🚇 #Shorts",
+    "pillar": "dark_side_chills",
+    "visual_style": "golden_sunset_shinkai",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-31T13:57:32.460342+00:00",
     "privacy_status": "public"
   }
 ]
