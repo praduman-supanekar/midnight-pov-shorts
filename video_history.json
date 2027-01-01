@@ -369,7 +369,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-30T13:57:12.568819+00:00",
     "privacy_status": "public",
-    "views": 23
+    "views": 24
   },
   {
     "video_id": "Blo1P0paZ30",
@@ -380,6 +380,18 @@
     "visual_style": "golden_sunset_shinkai",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-31T13:57:32.460342+00:00",
+    "privacy_status": "public",
+    "views": 405
+  },
+  {
+    "video_id": "7RsgVgV32D0",
+    "url": "https://www.youtube.com/shorts/7RsgVgV32D0",
+    "topic": "coffee-reflection-twist",
+    "title": "When Your Coffee Stares Back ☕️ #Shorts",
+    "pillar": "visual_reveal_twist",
+    "visual_style": "rainy_neon_lofi",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2027-01-01T13:57:20.260071+00:00",
     "privacy_status": "public"
   }
 ]
