@@ -357,7 +357,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-29T13:57:27.035987+00:00",
     "privacy_status": "public",
-    "views": 39
+    "views": 40
   },
   {
     "video_id": "CqywpNm3NC8",
@@ -381,7 +381,7 @@
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-31T13:57:32.460342+00:00",
     "privacy_status": "public",
-    "views": 405
+    "views": 403
   },
   {
     "video_id": "7RsgVgV32D0",
@@ -392,6 +392,18 @@
     "visual_style": "rainy_neon_lofi",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2027-01-01T13:57:20.260071+00:00",
+    "privacy_status": "public",
+    "views": 55
+  },
+  {
+    "video_id": "xJ5xSblRz-Q",
+    "url": "https://www.youtube.com/shorts/xJ5xSblRz-Q",
+    "topic": "toys-asmr-voice-control",
+    "title": "Toy Takes Over My Thoughts 😳 #Shorts",
+    "pillar": "midnight_dark_comedy",
+    "visual_style": "cozy_amber_desk_lamp",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2027-01-02T13:56:43.926671+00:00",
     "privacy_status": "public"
   }
 ]
