@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2027-01-01T11:00:55Z",
+  "updated_utc": "2027-01-02T11:00:55Z",
   "channel": "MidnightPOV",
   "confidence": 0.9,
-  "confidence_reason": "34 videos baseline",
+  "confidence_reason": "35 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "LOW",
-  "latest_views": 405,
-  "avg_views": 282.1,
+  "latest_views": 55,
+  "avg_views": 275.6,
   "banned_topics": [
     "night",
     "plans"
@@ -20,24 +20,24 @@
     "CEO Watchdog: Stop repeating overused terms (night) seen in >=3 of last 10 uploads.",
     "CEO Watchdog: Stop repeating overused terms (plans) seen in >=3 of last 10 uploads."
   ],
-  "radar_hint": "cozy winter music ❄️ lofi beats to study / relax to",
+  "radar_hint": "pov: you’re my new toy and i’m making you talk #asmr",
   "radar_opportunity": {
     "niche_label": "Late Night Aesthetic & Relatable POV",
-    "recommended_angle": "cozy winter music ❄️ lofi beats to study / relax to",
+    "recommended_angle": "pov: you’re my new toy and i’m making you talk #asmr",
     "top_outliers": [
       {
-        "title": "cozy winter music ❄️ lofi beats to study / relax to",
-        "views": 1035920,
-        "views_per_hour": 2428.9,
-        "outlier_multiplier": 43.98,
-        "source_handle": "@LofiGirl"
+        "title": "pov: you’re my new toy and i’m making you talk #asmr",
+        "views": 1279028,
+        "views_per_hour": 4487.8,
+        "outlier_multiplier": 138.9,
+        "source_handle": "UCShuogYiHw43JQ6MGollVCA"
       },
       {
-        "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-        "views": 285720,
-        "views_per_hour": 229.9,
-        "outlier_multiplier": 12.13,
-        "source_handle": "@ChillhopMusic"
+        "title": "turning you into handsome squidward #asmr",
+        "views": 1205333,
+        "views_per_hour": 3900.8,
+        "outlier_multiplier": 130.89,
+        "source_handle": "UCShuogYiHw43JQ6MGollVCA"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
